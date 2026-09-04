@@ -7,7 +7,7 @@ function Login() {
   const [password, setPassword] = useState("");
   
   const login = () => {
-    axios.post("http://localhost:8080/api/login", {
+    axios.post("http://localhost:8080/managemnt/loginCheck", {
       userId: userId,
       password: password
     })
