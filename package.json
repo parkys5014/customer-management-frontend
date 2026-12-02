@@ -1,5 +1,5 @@
 {
-  "name": "customer-manage",
+  "name": "customer-management-fronend",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -13,7 +13,7 @@
     "axios": "^1.18.0",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
-    "react-router-dom": "^7.18.3"
+    "react-router-dom": "^7.18.6"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
